@@ -1,5 +1,5 @@
 "use strict";
-const LAGER = "side-af5410f3";
+const LAGER = "side-8e7d4c7e";
 const FORHAND = ["./","./icon.svg","./manifest.webmanifest","./pwa.js","./style.css","./tjenester/klassiske-vw-deler/","./tjenester/reparasjon-og-vedlikehold/"];
 
 self.addEventListener("install", (e) => {
