@@ -1,0 +1,25 @@
+{
+  "name": "T1motor AS",
+  "short_name": "T1motor AS",
+  "description": "T1motor AS på Furnes har deler til klassisk VW som Boble, Buss og Karmann Ghia, og tar reparasjon og vedlikehold av bil.",
+  "lang": "nb",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#1f6f78",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}

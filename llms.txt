@@ -1,0 +1,15 @@
+# T1motor AS
+
+- Bransje: Reparasjon og vedlikehold av motorvogner
+- Sted: Furnes
+- E-post: post@t1motor.no
+- Telefon: 923 00 188
+
+## Tjenester
+
+- Klassiske VW-deler: Deler til Boble, Buss, Karmann Ghia, Type 3, Type 4 og Porsche 356.
+- Reparasjon og vedlikehold: Vi arbeider også med reparasjon og vedlikehold av motorvogner.
+
+## Om nettsiden
+
+Laget av Nettsideferdig (https://nettsideferdig.no/).
